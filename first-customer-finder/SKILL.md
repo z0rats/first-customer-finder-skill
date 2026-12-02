@@ -85,14 +85,14 @@ Never claim that a prospect is interested, has consented, or will buy. Label the
 
 Lead with the most actionable evidence. Use this order:
 
-1. **Verdict** — whether the startup has reachable early-customer signals.
+1. **Verdict** — where the strongest early-customer signals are and who leads the list. Do not open with yes or no; the page never shows a question.
 2. **ICP** — buyer, job, trigger, and disqualifiers.
 3. **Top prospect** — strongest evidence-backed candidate and why now.
-4. **Prospect shortlist** — source, pain signal, fit score, confidence, stage, why now, channel, and opener with a concrete CTA.
-5. **Repeated patterns** — pains and triggers appearing across prospects.
+4. **Who to talk to first** — source, pain signal, fit score, confidence, stage, why now, channel, and opener with a concrete CTA.
+5. **Signals that repeat** — pains and triggers appearing across prospects.
 6. **Considered, not qualified** — near-misses tracked in step 5, when any were worth recording.
-7. **Seven-day outreach plan** — a manual, low-volume validation sequence.
-8. **Limits** — missing evidence and what must be confirmed through real conversations.
+7. **What to do this week** — a manual, low-volume validation sequence.
+8. **Read this before acting** — missing evidence and what must be confirmed through real conversations.
 
 Create a standalone HTML report unless the user explicitly requests chat-only output:
 

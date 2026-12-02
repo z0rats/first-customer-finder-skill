@@ -103,14 +103,14 @@ The report includes:
 1. Early-customer verdict
 2. Primary ICP and disqualifiers
 3. Highest-confidence prospect
-4. Evidence-backed prospect shortlist
+4. Who to talk to first — the evidence-backed shortlist
 5. Fit and timing scores, plus a confidence rating per prospect
 6. Source links and signal dates, with a stale-signal flag when a signal is over a year old
 7. Personalized outreach openers with concrete CTAs
-8. Repeated pain patterns
+8. Signals that repeat
 9. Notable candidates considered but not qualified, with the reason
-10. Seven-day manual outreach plan
-11. Research limitations
+10. What to do this week
+11. Read this before acting
 
 Each prospect can also carry the date it was checked, the target role (observed or inferred), and a verified public contact route.
 

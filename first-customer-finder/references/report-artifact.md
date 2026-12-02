@@ -20,6 +20,8 @@ The generator prints `warning:` lines to stderr and still writes the report. Tre
 
 ## JSON schema
 
+Write `verdict` as one short paragraph that says where the strongest early-customer signals are and who leads the list. Do not open with yes or no; the page never shows a question.
+
 Fields are intentionally flat (`source_url`, `source_type`, `signal_date`, `pain_strength`, ...) rather than nested under a `source`/`scores` object. A model writing this JSON by hand is less likely to misplace or drop a field in a flat shape, and `generate_report.py` reads these exact keys — keep new fields flat too unless there's a concrete reason to nest.
 
 ```json

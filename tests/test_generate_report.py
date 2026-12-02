@@ -176,8 +176,8 @@ class RenderDimensionsTests(unittest.TestCase):
         out = generate_report.render_dimensions({"pain_strength": 5, "product_fit": 3})
         for label in generate_report.DIMENSIONS.values():
             self.assertIn(label, out)
-        self.assertIn("5/5", out)
-        self.assertIn("0/5", out)  # timing/reachability/evidence_quality missing -> default 0
+        self.assertIn("5 of 5", out)
+        self.assertIn("0 of 5", out)  # timing/reachability/evidence_quality missing -> default 0
 
 
 class BuildHtmlTests(unittest.TestCase):
@@ -402,7 +402,7 @@ class NewFieldRenderTests(unittest.TestCase):
         ]}
         out = generate_report.build_html(data)
         self.assertIn("<h2>Honest</h2>", out)
-        self.assertIn("55/100", out)  # (20 + 90) / 2
+        self.assertIn("55 of 100", out)  # (20 + 90) / 2
 
 
 class CliTests(unittest.TestCase):
